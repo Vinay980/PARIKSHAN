@@ -1,0 +1,15 @@
+{
+  "name": "truffle-project",
+  "version": "0.1.0",
+  "description": "Truffle project with SimpleStorage contract",
+  "scripts": {
+    "test": "truffle test",
+    "dev": "truffle develop"
+  },
+  "dependencies": {
+    "@truffle/hdwallet-provider": "^2.1.7"
+  },
+  "devDependencies": {
+    "truffle": "^5.11.5"
+  }
+}
